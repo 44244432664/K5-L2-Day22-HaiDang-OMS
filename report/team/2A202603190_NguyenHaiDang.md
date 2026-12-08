@@ -42,7 +42,7 @@ Nguyễn Hải Đăng xác nhận Nguyễn Tuấn Hưng đã hoàn thành lượ
 | Phạm vi export OMS/Pose | OMS 20/20 ảnh; Pose 8/8 ảnh theo manifest | Đúng phạm vi ảnh; 8 skeleton, wa05/wa09 không gán skeleton theo quyết định scope đã xác nhận. |
 | Box trẻ bật `can_review` | 8/8 = 100% | Đủ cờ review trong các box trẻ hiện có; không phải recall trẻ so với gold. |
 | Lượt độc lập của Nguyễn Tuấn Hưng | OMS 5/5; Pose 3/3 | Được Nguyễn Hải Đăng xác nhận, đã tổng hợp vào bản cuối trong Git. |
-| Báo cáo cá nhân hiện có | 4/5 = 80%, gồm báo cáo này | Số tệp tại checkout hiện tại. |
+| Báo cáo cá nhân hiện có | 5/5 = 100%, gồm báo cáo này | Số tệp tại checkout hiện tại. |
 | Nội dung báo cáo nhóm | 0/4 mục được điền; hiện còn mẫu | Chưa đủ phần báo cáo bắt buộc trong hồ sơ bàn giao. |
 | Tỷ lệ lỗi box `n_bad/n` và accuracy thuộc tính theo gold | Chưa có số liệu | Do Coach đối chiếu gold; không suy từ 8/8 câu QC hoặc 0 mục log mở. |
 
@@ -59,7 +59,7 @@ Nguyễn Hải Đăng chốt **Release** dựa trên 8/8 câu QC trả lời `ye
 | Ca seat/belt `wa11`, tuổi trẻ `wa15`, quy tắc và xác nhận `wa03/wa05/wa09/wa17/wa20` | [qc/review_log.csv](../../qc/review_log.csv), các dòng theo tên ảnh |
 | Box và thuộc tính trước/sau | [exports/before/oms.xml](../../exports/before/oms.xml), [exports/after/oms.xml](../../exports/after/oms.xml) |
 | Skeleton và ảnh chưa có skeleton | [exports/before/pose.xml](../../exports/before/pose.xml), [exports/after/pose.xml](../../exports/after/pose.xml) |
-| Báo cáo thành viên đã có | [Đặng Minh Quân](2A202603171_DangMinhQuan.md), [Cao Quang Linh](2A202603050_CaoQuangLinh.md), [Nguyễn Tuấn Hưng](2A202603199_NguyenTuanHung.md) |
+| Báo cáo thành viên đã có | [Đặng Minh Quân](2A202603171_DangMinhQuan.md), [Cao Quang Linh](2A202603050_CaoQuangLinh.md), [Đặng Quốc Thái](2A202603166_DangQuocThai.md), [Nguyễn Tuấn Hưng](2A202603199_NguyenTuanHung.md) |
 
 Mã dạng `…-b1`, `…-p1` là mã annotation theo thứ tự chuẩn hóa của checker; shape ID 6309/6317 là mã được ghi trong review log, không dùng làm khóa nối giữa task OMS và Pose.
 
