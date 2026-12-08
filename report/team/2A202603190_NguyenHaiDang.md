@@ -43,7 +43,7 @@ Nguyễn Hải Đăng xác nhận Nguyễn Tuấn Hưng đã hoàn thành lượ
 | Box trẻ bật `can_review` | 8/8 = 100% | Đủ cờ review trong các box trẻ hiện có; không phải recall trẻ so với gold. |
 | Lượt độc lập của Nguyễn Tuấn Hưng | OMS 5/5; Pose 3/3 | Được Nguyễn Hải Đăng xác nhận, đã tổng hợp vào bản cuối trong Git. |
 | Báo cáo cá nhân hiện có | 5/5 = 100%, gồm báo cáo này | Số tệp tại checkout hiện tại. |
-| Nội dung báo cáo nhóm | 0/4 mục được điền; hiện còn mẫu | Chưa đủ phần báo cáo bắt buộc trong hồ sơ bàn giao. |
+| Nội dung báo cáo nhóm | 4/4 mục được điền | Đã tổng hợp năm báo cáo cá nhân, QC, ca khó và lệnh chạy lại trong [báo cáo nhóm](group_report.md). |
 | Tỷ lệ lỗi box `n_bad/n` và accuracy thuộc tính theo gold | Chưa có số liệu | Do Coach đối chiếu gold; không suy từ 8/8 câu QC hoặc 0 mục log mở. |
 
 Nguyễn Hải Đăng chốt **Release** dựa trên 8/8 câu QC trả lời `yes`, 26 mục review đã được sửa hoặc xác nhận, không còn mục `open`, và bản nhãn cuối đã tổng hợp đóng góp của các thành viên. Đây là quyết định của reviewer; tỷ lệ lỗi box và accuracy thuộc tính theo gold do Coach đánh giá theo [RUBRIC.md](../../RUBRIC.md).
