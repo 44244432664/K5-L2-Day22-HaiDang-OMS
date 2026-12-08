@@ -63,7 +63,7 @@ Nguyễn Hải Đăng chốt **Release** dựa trên 8/8 câu QC trả lời `ye
 
 Mã dạng `…-b1`, `…-p1` là mã annotation theo thứ tự chuẩn hóa của checker; shape ID 6309/6317 là mã được ghi trong review log, không dùng làm khóa nối giữa task OMS và Pose.
 
-Các báo cáo thành viên ghi kết quả checker trước đó là 0 ERROR và 8 REVIEW. Checkout hiện tại chưa có thư mục `reports/` để đối chiếu log đó; lần kiểm chuẩn bị báo cáo ngày 08/12/2026 chưa chạy lại được checker vì Python thiếu `defusedxml`. Các số lượng và đối chiếu XML ở trên được kiểm trực tiếp từ tệp; xác nhận nội dung review do Nguyễn Hải Đăng cung cấp, chưa có kết quả checker mới sau cập nhật belt.
+Kiểm tra cuối ngày 08/12/2026: đã chạy normalize, checker và compare cho cả before/after sau cập nhật belt wa11. Cả hai lượt có 20 ảnh, 41 box, 8 skeleton, 0 ERROR và 8 REVIEW (`R_PENDING` do can_review của trẻ). `strip-metadata` không cần sửa XML nào; `verify-submission` đạt. Log giữ local tại `reports/before/`, `reports/after/`, `reports/compare/`; xác nhận review nội dung do Nguyễn Hải Đăng cung cấp.
 
 Các lệnh cần chạy lại từ gốc repo sau khi cài dependency theo [README.md](../../README.md), dùng manifest bài làm đã có:
 

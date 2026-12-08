@@ -62,7 +62,7 @@ Nguyễn Tuấn Hưng gán độc lập OMS trên `wa08`, `wa11`, `wa13`, `wa15`
 
 Phiếu QC có **8/8 câu `yes`**, không có `no` hoặc `N/A`. Review log có **26 mục trên 20 ảnh: 16 `fixed`, 10 `confirmed`, 0 `open`**. Các nhận xét trước khi duyệt được giữ làm lịch sử và có phần xác nhận reviewer bổ sung; tình trạng xác nhận riêng của từng người kiểm chéo vẫn theo ghi chú từng dòng CSV.
 
-Các báo cáo cá nhân ghi nhận kết quả checker trước đó là **0 ERROR, 8 REVIEW**; 8 REVIEW là cờ `can_review` của trẻ, không tự là lỗi nhãn. Checkout hiện chưa có log `reports/` để đối chiếu và chưa có kết quả checker mới sau cập nhật belt wa11; lần chuẩn bị báo cáo chưa chạy lại được checker do Python thiếu `defusedxml`.
+Kiểm tra cuối ngày 08/12/2026 sau cập nhật belt wa11: normalize, checker và compare đã chạy thành công. Cả before/after có **20 ảnh, 41 box, 8 skeleton, 0 ERROR, 8 REVIEW**. Tám REVIEW là `R_PENDING` do `can_review` của trẻ, không tự là lỗi nhãn. `strip-metadata` không sửa XML nào; **verify-submission đạt**. Log tại `reports/before/`, `reports/after/`, `reports/compare/` được giữ local.
 
 Release là quyết định của reviewer dựa trên hồ sơ QC. 8/8 câu `yes` không phải accuracy 100%; 0 mục `open` không phải tỷ lệ lỗi box 0%. Nhóm chưa có gold để tính `n_bad/n`, accuracy thuộc tính hoặc điểm Pose; các số liệu này do Coach đánh giá theo [rubric](../../RUBRIC.md). Dữ liệu là cảnh tổng hợp, không báo recall trẻ thật hoặc accuracy belt theo gold chưa được xác nhận.
 
@@ -92,4 +92,4 @@ python -m oms_lab strip-metadata
 python -m oms_lab verify-submission
 ```
 
-Các lệnh trên là hướng dẫn chạy lại, chưa phải log xác nhận đã chạy trong lần lập báo cáo này. Nếu export lại từ CVAT, chạy `strip-metadata` trước khi kiểm bài nộp. Tạo/kiểm tag `day22-submission` và nộp LMS theo [SUBMISSION.md](../../SUBMISSION.md) sau bước tự kiểm; báo cáo này chưa xác nhận đã hoàn tất các bước đó.
+Các lệnh trên đã được chạy trong lần kiểm cuối ngày 08/12/2026. Nếu export lại từ CVAT, chạy lại `strip-metadata` và kiểm bài nộp. Tag `day22-submission` gắn vào commit cuối theo [SUBMISSION.md](../../SUBMISSION.md); nộp LMS là bước riêng của từng thành viên.
