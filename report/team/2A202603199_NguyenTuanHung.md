@@ -13,11 +13,13 @@ Nhật ký QC hiện ghi tôi kiểm chéo các mục sau; các kết quả xử
 - `wa14`: xử lý hai box person trùng nhau, giữ shape 6314; trạng thái `fixed`.
 - `wa16`: shape 6319 được đổi từ `person` sang `item`; trạng thái `fixed`.
 
-Các mục trên được ghi trong [review_log.csv](../../qc/review_log.csv). Nhật ký vẫn ghi chờ xác nhận của reviewer; vì vậy các trạng thái này chưa được xem là quyết định review cuối cùng.
+Các mục trên được ghi trong [review_log.csv](../../qc/review_log.csv) và đã được Nguyễn Hải Đăng xác nhận theo kết quả sau sửa ngày 08/12/2026. Reviewer cũng xác nhận phần gán độc lập OMS 5 ảnh và Pose 3 ảnh của Nguyễn Tuấn Hưng đã hoàn thành; bản cuối trong Git đã tổng hợp phần gán nhãn và sửa của các thành viên, bao gồm đóng góp này.
+
+Quyết định bàn giao của reviewer là **Release**, căn cứ [phiếu QC](../../qc/qc_form.csv) có 8/8 câu trả lời `yes` và review log có 26 mục đã sửa hoặc xác nhận, không còn `open`. Đây là kết quả QC chung của nhóm; tỷ lệ lỗi box và accuracy thuộc tính theo gold do Coach đánh giá.
 
 ## Bằng chứng
 
 - Phạm vi công việc: [TEAM.md](../../TEAM.md).
 - Các mục đối chiếu và lý do: [review_log.csv](../../qc/review_log.csv).
 - Bản XML chung trước và sau review: [exports/before/](../../exports/before/) và [exports/after/](../../exports/after/).
-- Tại thời điểm viết, checker ghi nhận 20 ảnh, 41 box, 8 pose, 0 lỗi và 8 mục REVIEW ở cả hai lượt. Hai bản `before` và `after` hiện giống nhau; cần reviewer xác nhận và export lại bản cuối nếu có sửa đổi.
+- Kết quả checker được ghi nhận trước đó: 20 ảnh, 41 box, 8 pose, 0 lỗi và 8 mục REVIEW ở cả hai lượt. Sau xác nhận reviewer ngày 08/12/2026, bản OMS `after` đã đổi belt của hai person ở `wa11` từ `unknown` sang `not_fastened`; hai bản Pose vẫn giống nhau. Chưa có kết quả checker mới sau thay đổi belt; xem [báo cáo reviewer](2A202603190_NguyenHaiDang.md) để biết số liệu và trạng thái bàn giao hiện tại.

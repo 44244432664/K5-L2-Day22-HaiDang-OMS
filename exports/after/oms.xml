@@ -103,13 +103,13 @@
     <box label="person" source="manual" occluded="1" xtl="0.00" ytl="83.00" xbr="398.00" ybr="639.00" z_order="0">
       <attribute name="seat">S3</attribute>
       <attribute name="age">adult</attribute>
-      <attribute name="belt">unknown</attribute>
+      <attribute name="belt">not_fastened</attribute>
       <attribute name="can_review">false</attribute>
     </box>
     <box label="person" source="manual" occluded="1" xtl="556.00" ytl="202.00" xbr="959.00" ybr="639.00" z_order="0">
       <attribute name="seat">S5</attribute>
       <attribute name="age">adult</attribute>
-      <attribute name="belt">unknown</attribute>
+      <attribute name="belt">not_fastened</attribute>
       <attribute name="can_review">false</attribute>
     </box>
   </image>
